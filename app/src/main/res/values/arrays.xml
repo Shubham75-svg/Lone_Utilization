@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="loan_types">
+        <item>Select Loan Type</item>
+        <item>Personal Loan</item>
+        <item>Home Loan</item>
+        <item>Car Loan</item>
+        <item>Education Loan</item>
+        <item>Business Loan</item>
+    </string-array>
+
+    <string-array name="employment_types">
+        <item>Select Employment Type</item>
+        <item>Salaried</item>
+        <item>Self-Employed</item>
+        <item>Business</item>
+        <item>Freelancer</item>
+        <item>Student</item>
+    </string-array>
+
+    <string-array name="loan_tenure">
+        <item>Select Tenure</item>
+        <item>6 Months</item>
+        <item>1 Year</item>
+        <item>2 Years</item>
+        <item>3 Years</item>
+        <item>5 Years</item>
+    </string-array>
+</resources>

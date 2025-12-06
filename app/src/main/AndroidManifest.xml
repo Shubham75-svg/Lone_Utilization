@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.lone_utilizetion">
+
+    <!-- Permissions - Removed duplicates -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.AppCompat.Light.DarkActionBar"
+        tools:targetApi="31">
+
+        <!-- Main Launcher Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="Loan App Login">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- OTP Verification -->
+        <activity
+            android:name=".OtpVerificationActivity"
+            android:label="Verify OTP"
+            android:exported="false" />
+
+        <!-- Main Dashboard -->
+        <activity
+            android:name=".DashboardActivity"
+            android:label="Loan Dashboard"
+            android:exported="false" />
+
+        <!-- WORKING Loan Verification Activity - ADD THIS -->
+        <activity
+            android:name=".DashboardActivity$WorkingLoanVerificationActivity"
+            android:label="Loan Verification"
+            android:exported="false" />
+
+        <!-- Loan Application -->
+        <activity
+            android:name=".LoanApplicationActivity"
+            android:label="Apply for Loan"
+            android:exported="false" />
+
+        <!-- Loan Status -->
+        <activity
+            android:name=".LoanStatusActivity"
+            android:label="Loan Status"
+            android:exported="false" />
+
+        <!-- Profile Activity -->
+        <activity
+            android:name=".ProfileActivity"
+            android:label="My Profile"
+            android:exported="false" />
+
+        <!-- Financial Tools -->
+        <activity
+            android:name=".FinancialToolsActivity"
+            android:label="Financial Tools"
+            android:exported="false" />
+
+        <!-- Verification Activities -->
+        <activity
+            android:name=".VerificationDashboardActivity"
+            android:label="Loan Verification"
+            android:exported="false" />
+
+        <activity
+            android:name=".CameraVerificationActivity"
+            android:label="Asset Verification"
+            android:exported="false" />
+
+        <activity
+            android:name=".VerificationSuccessActivity"
+            android:label="Verification Success"
+            android:exported="false" />
+
+        <!-- Loan Verification Activities -->
+        <activity
+            android:name=".VerificationResultActivity"
+            android:label="Verification Result"
+            android:exported="false" />
+
+        <!-- Loan Schemes -->
+        <activity
+            android:name=".LoanSchemesActivity"
+            android:label="Loan Schemes"
+            android:exported="false" />
+
+        <!-- Financial Tools Activities -->
+        <activity
+            android:name=".LoanCalculatorActivity"
+            android:label="Loan Calculator"
+            android:exported="false" />
+
+        <activity
+            android:name=".FinancialEducationActivity"
+            android:label="Financial Education"
+            android:exported="false" />
+
+        <activity
+            android:name=".RepaymentPlannerActivity"
+            android:label="Repayment Planner"
+            android:exported="false" />
+
+        <activity
+            android:name=".EmergencyFundActivity"
+            android:label="Emergency Fund"
+            android:exported="false" />
+
+        <activity
+            android:name=".FinancialGoalsActivity"
+            android:label="Financial Goals"
+            android:exported="false" />
+
+        <activity
+            android:name=".CreditScoreActivity"
+            android:label="Credit Score"
+            android:exported="false" />
+
+        <!-- File Provider for Camera and File Sharing -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="com.example.lone_utilizetion.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

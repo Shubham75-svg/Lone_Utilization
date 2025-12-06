@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="etLoanPurpose" type="id" />
+    <item name="schemesContainer" type="id" />
+    <item name="cameraPreviewContainer" type="id" />
+    <item name="tvLoanId" type="id" />
+    <item name="tvPurpose" type="id" />
+    <item name="tvStatus" type="id" />
+    <item name="btnStartVerification" type="id" />
+</resources>

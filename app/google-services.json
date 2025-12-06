@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963612094907",
+    "project_id": "loan-utilization-app-683c9",
+    "storage_bucket": "loan-utilization-app-683c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963612094907:android:debeb3f1e808e525b6149e",
+        "android_client_info": {
+          "package_name": "com.example.lone_utilizetion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4tSEOR0p4bvlm0JMVDaP7pkvAd5R52-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

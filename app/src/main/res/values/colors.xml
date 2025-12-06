@@ -1,0 +1,14 @@
+<resources>
+    <!-- Existing colors -->
+    <color name="color_primary">#2196F3</color>
+    <color name="color_primary_dark">#1976D2</color>
+    <color name="color_accent">#FF4081</color>
+
+    <!-- Profile colors -->
+    <color name="profile_color_1">#4CAF50</color>
+    <color name="profile_color_2">#2196F3</color>
+    <color name="profile_color_3">#FF9800</color>
+    <color name="profile_color_4">#9C27B0</color>
+    <color name="profile_color_5">#F44336</color>
+    <color name="profile_color_6">#607D8B</color>
+</resources>
